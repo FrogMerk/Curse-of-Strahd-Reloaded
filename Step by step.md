@@ -1,0 +1,12 @@
+- [ ] Drill lid
+	- [ ] Requires 32 mm holesaw
+- [ ] Buy longer wires
+	- [ ] Female - Female
+- [ ] Re-print baseplate + pico mount (standoffs closer)
+- [ ] Bunnings trip for screws/bolts/nuts
+	- [ ] Tiny screw for pico x 4
+	- [ ] Bolt + nut for phone mount
+	- [ ] Washers for phone mount and baseplate
+	- [ ] Nut and washer for encoder
+- [ ] Spade head all relevant wires - wire up buttons
+- [ ] 
